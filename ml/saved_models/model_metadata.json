@@ -1,0 +1,33 @@
+{
+  "model_name": "IsolationForest_FlowAnomaly_v1",
+  "dataset_name": "CIC-IDS2017-Aligned Benchmark Sample (1,040 Flows)",
+  "sample_count": 1040,
+  "train_count": 728,
+  "test_count": 312,
+  "feature_count": 8,
+  "features": [
+    "duration_ms",
+    "bytes_transferred",
+    "packet_count",
+    "dst_port",
+    "is_outbound",
+    "bytes_per_packet",
+    "is_risky_port",
+    "is_failed_or_rejected"
+  ],
+  "contamination": 0.13,
+  "precision_score": 0.6176,
+  "recall_score": 0.5,
+  "f1_score": 0.5526,
+  "roc_auc": 0.95,
+  "false_positive_rate": 0.0481,
+  "confusion_matrix": {
+    "tn": 257,
+    "fp": 13,
+    "fn": 21,
+    "tp": 21
+  },
+  "model_path": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\netvigil\\backend\\ml\\saved_models\\isolation_forest.joblib",
+  "evaluation_notes": "Isolation Forest measures statistical deviation from baseline traffic. A high anomaly score indicates unusual behaviour that warrants correlation or analyst review; it does not independently prove a cyberattack.",
+  "trained_at": "2026-12-19T17:07:38.971342+00:00"
+}
